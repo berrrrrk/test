@@ -1,11 +1,7 @@
-
 {
   "name": "Bluetooth Audio Fix",
   "description": "Prevents Discord from enabling handsfree mode while in a call",
-  "authors": [
-    "Narwhal",
-    "redstonekasi"
-  ],
+  "authors": ["Narwhal", "redstonekasi"],
   "version": "1.0.0",
   "main": "index.js"
 }
